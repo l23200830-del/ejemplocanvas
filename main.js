@@ -5,8 +5,8 @@ var canvas = document.getElementById("canvas");
 var ctx = canvas.getContext("2d");
 
 //hacer un ajuste automatico a la mitad de la pantalla
-//canvas.width=window.innerWidth/2;
-//canvas.height=window.innerHeight/2;
+// canvas.width=window.innerWidth/2;
+// canvas.height=window.innerHeight/2;
 
 
 // Color del rectángulo
